@@ -11,7 +11,7 @@
   gap: 8px;
 }
 #container-widget .payment-method {
-  border: 1px solid #E4E5E9;
+  border: 0px solid #E4E5E9;
   border-radius: 4px;
   padding: 16px;
   display: flex;
@@ -80,6 +80,9 @@
   height: 20px;
   margin-top: 0;
 }
-#container-widget .payment-method.PaymentCard.selected label { 
+#container-widget .payment-method.PaymentCard.selected label, #container-widget .payment-method.PaymentCard.selected .logo-card_brand { 
   display: none;
+}
+#container-widget .payment-method.PaymentCard.selected .content-form {
+  border-top: none !important;
 }
