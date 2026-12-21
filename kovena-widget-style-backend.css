@@ -1,0 +1,82 @@
+#kvn-loading {
+  background: none !important;
+}
+#kvn-loader { display: none !important }
+#container-widget {
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+#container-widget .payment-method {
+  border: 1px solid #E4E5E9;
+  border-radius: 4px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  max-height: 56px;
+}
+#container-widget .payment-method.BrPix.selected {
+  max-height: unset;
+  gap: 20px;
+  border-color: #7A7D85 !important;
+}
+#container-widget .payment-method.PaymentCard.selected { 
+  border-color: #7A7D85 !important;
+  max-height: unset;
+  gap: 20px;
+}
+#container-widget .payment-method.PaymentCard.selected .content-form { 
+  display: block;
+  border-top: 1px solid #F5F5F8;
+  padding: 20px 0 0 0;
+}
+#container-widget .payment-method.BrPix.selected .content-form { 
+  display: block;
+  border-top: 1px solid #F5F5F8;
+  padding: 20px 0 0 0;
+}
+#container-widget .payment-method.GooglePay.selected .content-form { 
+  display: none;
+}
+#container-widget .payment-method.ApplePay.selected .content-form { 
+  display: none;
+}
+#container-widget .payment-method .custom-radio {
+  width: 15px;
+  height: 15px;
+  border-width: 1px;
+  border-color: #B9BABE !important;
+}
+#container-widget .payment-method input[type=radio]:checked+.custom-radio {
+  background-color: #FFF;
+  border: 1px solid #060E9F !important;
+}
+#container-widget .payment-method input[type=radio]:checked+.custom-radio:after {
+  content: "";
+  display: block;
+  width: 11px;
+  height: 11px;
+  background-color: #060E9F;
+  border-radius: 99px;
+}
+#container-widget .payment-method>label {
+  gap: 8px;
+  align-items: center;
+  padding: 0;
+}
+#container-widget .payment-method>label .method-header {
+  width: auto;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#container-widget .payment-method>label .method-header img {
+  width: auto;
+  height: 20px;
+  margin-top: 0;
+}
